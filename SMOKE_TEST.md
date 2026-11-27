@@ -55,3 +55,7 @@ Not independently validated as financial or production ML models. No actual HBS 
 
 ## Analytics edition
 See ANALYTICS_QA.md for the 132 additional checks, including the 96 area/method calculations. Prior QA history is retained above.
+
+
+## Review edition
+44 targeted checks passed; see REVIEW_QA.md. Mockup-image tests in previous QA records are historical and no longer apply. Updated PDF rendered and visually inspected; exactly one US Letter page.
