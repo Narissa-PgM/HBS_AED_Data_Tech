@@ -34,3 +34,7 @@ Proposed Impact Circle engagement model is a candidate-designed seven-stage life
 
 ## Reporting-first edition
 The landing page opens the monthly leadership performance report. Select Daily, Weekly, Monthly, Quarterly or Yearly for complete synthetic reports. Print the selected report, or open `sample-leadership-reports.pdf` for the five-page frozen example pack. The live outlook is distinct from fixed historical sample periods. The previous operating cadence is retained in Detailed workspaces as an optional appendix; all models and existing decision frameworks remain available. See `REPORTING_QA.md`.
+
+## Career profile integration
+
+The website now includes `career-profile.html`, cloned from the prior portrait-based profile and tailored to HBS AE&D posting 004096SR. The portrait is embedded. `index.html` links to the profile in its header and candidate evidence section; the profile links back to the report gallery, executive brief, five-report PDF and six detailed workspaces. Keep these files in the same GitHub Pages directory. The proposed publication path is `HBS_AED_Data_Tech`; live publishing has not been performed. Historical career evidence is candidate-reported; the reporting blueprint is eight internal FAS sources and seven external benchmarks. Work-sample scenarios remain synthetic. See `PROFILE_QA.md` for the targeted checks and limits.

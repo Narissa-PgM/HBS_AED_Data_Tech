@@ -66,3 +66,7 @@ See `FINAL_TERMINOLOGY_QA.md` for targeted verification and the full-regression 
 
 ## Reporting edition
 50 targeted checks passed; see REPORTING_QA.md for exact checks and limitations.
+
+## Career-profile integration
+
+81 targeted checks passed (browser and static/package checks); see `PROFILE_QA.md`. The original HBS model script blocks and both PDFs are byte-identical to the Reporting Edition. Local iframe navigation and the live GitHub site are not independently verified.

@@ -1,0 +1,89 @@
+# HBS AE&D career profile integration QA
+
+Browser: Chromium; set_content browser fixture; local file navigation restricted.
+
+81 targeted checks passed.
+
+- PASS — Profile width 360 contained
+- PASS — Portrait loaded at 360
+- PASS — Profile width 390 contained
+- PASS — Portrait loaded at 390
+- PASS — Profile width 768 contained
+- PASS — Portrait loaded at 768
+- PASS — Profile width 1024 contained
+- PASS — Portrait loaded at 1024
+- PASS — Profile width 1440 contained
+- PASS — Portrait loaded at 1440
+- PASS — Corrected source-count summary
+- PASS — Original source network retained
+- PASS — Proof popup k-1 opens
+- PASS — Proof popup k-1 populated
+- PASS — Source popup corrected
+- PASS — Proof popup k-1 closes
+- PASS — Proof popup k-2 opens
+- PASS — Proof popup k-2 populated
+- PASS — Proof popup k-2 closes
+- PASS — Proof popup k-3 opens
+- PASS — Proof popup k-3 populated
+- PASS — Proof popup k-3 closes
+- PASS — Proof popup k-4 opens
+- PASS — Proof popup k-4 populated
+- PASS — Proof popup k-4 closes
+- PASS — Proof popup hbs-1 opens
+- PASS — Proof popup hbs-1 populated
+- PASS — Proof popup hbs-1 closes
+- PASS — Proof popup hbs-2 opens
+- PASS — Proof popup hbs-2 populated
+- PASS — Proof popup hbs-2 closes
+- PASS — Proof popup hbs-3 opens
+- PASS — Proof popup hbs-3 populated
+- PASS — Proof popup hbs-3 closes
+- PASS — Proof popup hbs-4 opens
+- PASS — Proof popup hbs-4 populated
+- PASS — Proof popup hbs-4 closes
+- PASS — Proof popup hbs-5 opens
+- PASS — Proof popup hbs-5 populated
+- PASS — Proof popup hbs-5 closes
+- PASS — Proof popup hbs-6 opens
+- PASS — Proof popup hbs-6 populated
+- PASS — Proof popup hbs-6 closes
+- PASS — Role mix 1 opens
+- PASS — Role mix 2 opens
+- PASS — Role mix 3 opens
+- PASS — Role mix 4 opens
+- PASS — Role mix 5 opens
+- PASS — Role mix 6 opens
+- PASS — Work sample overview opens
+- PASS — Work sample overview new-tab fallback matches iframe
+- PASS — Work sample now opens
+- PASS — Work sample now new-tab fallback matches iframe
+- PASS — Work sample playbook opens
+- PASS — Work sample playbook new-tab fallback matches iframe
+- PASS — Work sample hbs-1 opens
+- PASS — Work sample hbs-1 new-tab fallback matches iframe
+- PASS — Work sample hbs-2 opens
+- PASS — Work sample hbs-2 new-tab fallback matches iframe
+- PASS — Work sample hbs-3 opens
+- PASS — Work sample hbs-3 new-tab fallback matches iframe
+- PASS — Work sample hbs-4 opens
+- PASS — Work sample hbs-4 new-tab fallback matches iframe
+- PASS — Work sample hbs-5 opens
+- PASS — Work sample hbs-5 new-tab fallback matches iframe
+- PASS — Work sample hbs-6 opens
+- PASS — Work sample hbs-6 new-tab fallback matches iframe
+- PASS — Header reciprocal career profile link
+- PASS — Six existing signals retained
+- PASS — Hash route area0 reveals workspace
+- PASS — Hash route area1 reveals workspace
+- PASS — Hash route area2 reveals workspace
+- PASS — Hash route area3 reveals workspace
+- PASS — Hash route area4 reveals workspace
+- PASS — Hash route area5 reveals workspace
+- PASS — No page errors on exercised paths
+- PASS — executive-brief.pdf unchanged
+- PASS — sample-leadership-reports.pdf unchanged
+- PASS — All original hub script blocks byte-identical
+- PASS — No duplicate static IDs in profile
+- PASS — No duplicate static IDs in hub
+
+Limitations: historical evidence is candidate-reported; HBS production systems, formal authority and the live GitHub site are unverified. All existing HBS model scripts and PDF documents were preserved. The iframe target and matching new-tab destination were checked; end-to-end frame loading was not independently verified. Full 96-model regression was not rerun.
