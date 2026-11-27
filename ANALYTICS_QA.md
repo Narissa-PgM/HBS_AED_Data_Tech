@@ -1,0 +1,138 @@
+# Statistical decision studio — QA
+
+132 checks passed in Chromium (set_content).
+
+- Original six live signal defaults preserved exactly
+- No new top navigation
+- Area 1 method 1: finite and deterministic outputs
+- Area 1 method 2: finite and deterministic outputs
+- Area 1 method 3: finite and deterministic outputs
+- Area 1 method 4: finite and deterministic outputs
+- Area 1 method 5: finite and deterministic outputs
+- Area 1 method 6: finite and deterministic outputs
+- Area 1 method 7: finite and deterministic outputs
+- Area 1 method 8: finite and deterministic outputs
+- Area 1 method 9: finite and deterministic outputs
+- Area 1 method 10: finite and deterministic outputs
+- Area 1 method 11: finite and deterministic outputs
+- Area 1 method 12: finite and deterministic outputs
+- Area 1 method 13: finite and deterministic outputs
+- Area 1 method 14: finite and deterministic outputs
+- Area 1 method 15: finite and deterministic outputs
+- Area 1 method 16: finite and deterministic outputs
+- Area 2 method 1: finite and deterministic outputs
+- Area 2 method 2: finite and deterministic outputs
+- Area 2 method 3: finite and deterministic outputs
+- Area 2 method 4: finite and deterministic outputs
+- Area 2 method 5: finite and deterministic outputs
+- Area 2 method 6: finite and deterministic outputs
+- Area 2 method 7: finite and deterministic outputs
+- Area 2 method 8: finite and deterministic outputs
+- Area 2 method 9: finite and deterministic outputs
+- Area 2 method 10: finite and deterministic outputs
+- Area 2 method 11: finite and deterministic outputs
+- Area 2 method 12: finite and deterministic outputs
+- Area 2 method 13: finite and deterministic outputs
+- Area 2 method 14: finite and deterministic outputs
+- Area 2 method 15: finite and deterministic outputs
+- Area 2 method 16: finite and deterministic outputs
+- Area 3 method 1: finite and deterministic outputs
+- Area 3 method 2: finite and deterministic outputs
+- Area 3 method 3: finite and deterministic outputs
+- Area 3 method 4: finite and deterministic outputs
+- Area 3 method 5: finite and deterministic outputs
+- Area 3 method 6: finite and deterministic outputs
+- Area 3 method 7: finite and deterministic outputs
+- Area 3 method 8: finite and deterministic outputs
+- Area 3 method 9: finite and deterministic outputs
+- Area 3 method 10: finite and deterministic outputs
+- Area 3 method 11: finite and deterministic outputs
+- Area 3 method 12: finite and deterministic outputs
+- Area 3 method 13: finite and deterministic outputs
+- Area 3 method 14: finite and deterministic outputs
+- Area 3 method 15: finite and deterministic outputs
+- Area 3 method 16: finite and deterministic outputs
+- Area 4 method 1: finite and deterministic outputs
+- Area 4 method 2: finite and deterministic outputs
+- Area 4 method 3: finite and deterministic outputs
+- Area 4 method 4: finite and deterministic outputs
+- Area 4 method 5: finite and deterministic outputs
+- Area 4 method 6: finite and deterministic outputs
+- Area 4 method 7: finite and deterministic outputs
+- Area 4 method 8: finite and deterministic outputs
+- Area 4 method 9: finite and deterministic outputs
+- Area 4 method 10: finite and deterministic outputs
+- Area 4 method 11: finite and deterministic outputs
+- Area 4 method 12: finite and deterministic outputs
+- Area 4 method 13: finite and deterministic outputs
+- Area 4 method 14: finite and deterministic outputs
+- Area 4 method 15: finite and deterministic outputs
+- Area 4 method 16: finite and deterministic outputs
+- Area 5 method 1: finite and deterministic outputs
+- Area 5 method 2: finite and deterministic outputs
+- Area 5 method 3: finite and deterministic outputs
+- Area 5 method 4: finite and deterministic outputs
+- Area 5 method 5: finite and deterministic outputs
+- Area 5 method 6: finite and deterministic outputs
+- Area 5 method 7: finite and deterministic outputs
+- Area 5 method 8: finite and deterministic outputs
+- Area 5 method 9: finite and deterministic outputs
+- Area 5 method 10: finite and deterministic outputs
+- Area 5 method 11: finite and deterministic outputs
+- Area 5 method 12: finite and deterministic outputs
+- Area 5 method 13: finite and deterministic outputs
+- Area 5 method 14: finite and deterministic outputs
+- Area 5 method 15: finite and deterministic outputs
+- Area 5 method 16: finite and deterministic outputs
+- Area 6 method 1: finite and deterministic outputs
+- Area 6 method 2: finite and deterministic outputs
+- Area 6 method 3: finite and deterministic outputs
+- Area 6 method 4: finite and deterministic outputs
+- Area 6 method 5: finite and deterministic outputs
+- Area 6 method 6: finite and deterministic outputs
+- Area 6 method 7: finite and deterministic outputs
+- Area 6 method 8: finite and deterministic outputs
+- Area 6 method 9: finite and deterministic outputs
+- Area 6 method 10: finite and deterministic outputs
+- Area 6 method 11: finite and deterministic outputs
+- Area 6 method 12: finite and deterministic outputs
+- Area 6 method 13: finite and deterministic outputs
+- Area 6 method 14: finite and deterministic outputs
+- Area 6 method 15: finite and deterministic outputs
+- Area 6 method 16: finite and deterministic outputs
+- Dashboard shortcut opens studio
+- Method 1 renders metrics and chart
+- Method 2 renders metrics and chart
+- Method 3 renders metrics and chart
+- Method 4 renders metrics and chart
+- Method 5 renders metrics and chart
+- Method 6 renders metrics and chart
+- Method 7 renders metrics and chart
+- Method 8 renders metrics and chart
+- Method 9 renders metrics and chart
+- Method 10 renders metrics and chart
+- Method 11 renders metrics and chart
+- Method 12 renders metrics and chart
+- Method 13 renders metrics and chart
+- Method 14 renders metrics and chart
+- Method 15 renders metrics and chart
+- Method 16 renders metrics and chart
+- Area 1 selectable
+- Area 2 selectable
+- Area 3 selectable
+- Area 4 selectable
+- Area 5 selectable
+- Area 6 selectable
+- Monte Carlo stress and reset update deterministic results
+- Chart enlargement and close
+- CSV export includes provenance and model output
+- Full Index search and jump
+- Open studio fits width 360
+- Open studio fits width 390
+- Open studio fits width 768
+- Open studio fits width 1024
+- Open studio fits width 1440
+- No duplicate IDs
+- No JavaScript page errors
+
+Scope: deterministic and finite calculations across 96 default combinations, interactive rendering, CSV and responsive widths; not independent statistical certification. No real HBS data, model approvals or live GitHub test.

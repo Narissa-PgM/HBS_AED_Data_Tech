@@ -52,3 +52,6 @@
 - PASS — 1440px dashboard and appendix
 
 Not independently validated as financial or production ML models. No actual HBS data or integrations. Print layout and physical devices not tested.
+
+## Analytics edition
+See ANALYTICS_QA.md for the 132 additional checks, including the 96 area/method calculations. Prior QA history is retained above.
