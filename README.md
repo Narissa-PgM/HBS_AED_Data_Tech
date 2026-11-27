@@ -27,3 +27,10 @@ Open **Statistical decision studio** from the dashboard, any of the six detailed
 
 ## Review edition
 Candidate-confirmed 15-source blueprint: eight internal FAS sources and seven external benchmarks. Static mockups and their image payloads removed. Current-state checklist, team coverage and AI governance clarified in existing workspaces. See `REVIEW_QA.md` for current checks; earlier QA files are historical.
+
+## Final terminology edition
+Proposed Impact Circle engagement model is a candidate-designed seven-stage lifecycle, not an official HBS program. Cash benefit labels specify the three-year horizon. The HBS enabler wording is corrected. The one-page brief also identifies the proposed framework. See `FINAL_TERMINOLOGY_QA.md`.
+
+
+## Reporting-first edition
+The landing page opens the monthly leadership performance report. Select Daily, Weekly, Monthly, Quarterly or Yearly for complete synthetic reports. Print the selected report, or open `sample-leadership-reports.pdf` for the five-page frozen example pack. The live outlook is distinct from fixed historical sample periods. The previous operating cadence is retained in Detailed workspaces as an optional appendix; all models and existing decision frameworks remain available. See `REPORTING_QA.md`.
