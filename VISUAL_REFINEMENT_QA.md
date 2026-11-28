@@ -1,0 +1,55 @@
+# Visual refinement QA
+
+- PASS: All original script blocks identical
+- PASS: Other package files identical
+- PASS: Executive signals identical
+- PASS: Navigation identical
+- PASS: Monthly report default
+- PASS: Report 1 identical
+- PASS: Report 2 identical
+- PASS: Report 3 identical
+- PASS: Report 4 identical
+- PASS: Report 5 identical
+- PASS: Five federation nodes
+- PASS: Three gates six decisions
+- PASS: Roadmap phase 1
+- PASS: Roadmap phase 2
+- PASS: Roadmap phase 3
+- PASS: Roadmap phase 4
+- PASS: Six proof rows
+- PASS: Three AI policy columns
+- PASS: No page overflow 360px
+- PASS: No page overflow 390px
+- PASS: Proof table fits mobile
+- PASS: Decision table fits mobile
+- PASS: No page overflow 768px
+- PASS: No page overflow 1024px
+- PASS: No page overflow 1440px
+- PASS: Area 1 framework 1 opens
+- PASS: Area 1 framework 2 opens
+- PASS: Area 1 framework 3 opens
+- PASS: Area 1 framework 4 opens
+- PASS: Area 2 framework 1 opens
+- PASS: Area 2 framework 2 opens
+- PASS: Area 2 framework 3 opens
+- PASS: Area 2 framework 4 opens
+- PASS: Area 3 framework 1 opens
+- PASS: Area 3 framework 2 opens
+- PASS: Area 3 framework 3 opens
+- PASS: Area 3 framework 4 opens
+- PASS: Area 4 framework 1 opens
+- PASS: Area 4 framework 2 opens
+- PASS: Area 4 framework 3 opens
+- PASS: Area 4 framework 4 opens
+- PASS: Area 5 framework 1 opens
+- PASS: Area 5 framework 2 opens
+- PASS: Area 5 framework 3 opens
+- PASS: Area 5 framework 4 opens
+- PASS: Area 6 framework 1 opens
+- PASS: Area 6 framework 2 opens
+- PASS: Area 6 framework 3 opens
+- PASS: Area 6 framework 4 opens
+- PASS: No duplicate IDs
+- PASS: No JavaScript errors
+
+Presentation-only edits; all original scripts and earlier non-index files identical. All five reports compared. Screen-only CSS; PDF files copied unchanged. Full 96-model regression, print and live GitHub testing not repeated.
